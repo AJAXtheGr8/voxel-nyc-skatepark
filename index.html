@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:," />
+  <title>VOXEL NYC SKATEPARK</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud" aria-hidden="true">
+    <div id="hud-top">
+      <div id="score-panel">
+        <div id="score-label">SCORE</div>
+        <div id="score-value">0</div>
+      </div>
+      <div id="combo-panel">
+        <div id="combo-badge">×1</div>
+        <div id="combo-name"></div>
+      </div>
+      <div id="speed-panel">
+        <span id="speed-value">0</span><span id="speed-unit">km/h</span>
+        <div id="speed-bar"><div id="speed-fill"></div></div>
+      </div>
+    </div>
+    <div id="hud-bottom">
+      <div id="balance-panel">
+        <div id="balance-label">GRIND BALANCE</div>
+        <div id="balance-gauge">
+          <div id="balance-center"></div>
+          <div id="balance-needle"></div>
+        </div>
+      </div>
+      <div id="camera-panel">CAM <span id="camera-mode">CHASE</span></div>
+      <div id="legend">
+        <span><b>W</b> push</span><span><b>S</b> brake</span><span><b>A/D</b> steer / spin</span>
+        <span><b>SPACE</b> ollie / pop out</span><span><b>J</b> kickflip</span><span><b>K</b> heelflip</span>
+        <span><b>C</b> camera</span><span><b>V</b> crouch / pump</span><span>grind auto on rails</span>
+        <span><b>M</b> mute</span><span><b>R</b> reset</span>
+      </div>
+    </div>
+    <div id="trick-popup"></div>
+    <div id="crash-flash"></div>
+  </div>
+
+  <div id="start-overlay">
+    <div id="start-card">
+      <h1>VOXEL NYC SKATEPARK</h1>
+      <p>Lower-Manhattan-style block · everything procedural, no external assets</p>
+      <p class="keys">W A S D · SPACE ollie · J kickflip · K heelflip · C camera · V crouch · M mute · R reset · grind engages automatically on rails</p>
+      <button id="start-btn">CLICK TO SKATE</button>
+    </div>
+  </div>
+
+  <div id="error-overlay" hidden>
+    <h2>RAN INTO A WALL (LITERALLY)</h2>
+    <pre id="error-text"></pre>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
